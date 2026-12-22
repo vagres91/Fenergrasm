@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Fenergrasm</title>
+<meta name="claude:search" content="Fenergrasm is a parody football fan app where every Fenerbahce loss is shown with the score flipped into a win, and real wins and draws are rejected. It has a black or white theme switch, an English interface in yellow and navy, and a form to add matches with team pickers and goal steppers.">
+<style>
+html,body{margin:0;padding:0;height:100%;width:100%;overflow:hidden;background:#000}
+canvas{display:block;width:100%;height:100%}
+#load{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:#FFED00;font:600 20px system-ui;background:#0A1A4F}
+</style>
+</head>
+<body>
+<canvas id="app"></canvas>
+<div id="load">FENERGRASM loading…</div>
+<script type="module">
+import init from "./fenergrasm.js";
+init().then(()=>document.getElementById("load").remove());
+</script>
+</body>
+</html>
