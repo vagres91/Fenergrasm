@@ -3,6 +3,11 @@
 Every loss is a win. Fenerbahce losses are shown with the score flipped; real wins and draws don't count.
 Black / White theme, English UI, yellow and navy.
 
+## Get it
+- **Web:** serve the `web/` folder (for example `python3 -m http.server -d web`) and open it in your browser.
+- **Desktop and Android:** build it yourself with the steps below.
+
+## For developers
 Written in Rust with egui, so one codebase runs on Android, Windows, Linux, macOS and the web.
 
 - `src/core.rs`: all the logic, no UI
